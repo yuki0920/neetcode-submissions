@@ -1,0 +1,18 @@
+class Solution {
+    fun isHappy(n: Int): Boolean {
+        // 見つけた数字を入れる
+        val seen = mutableSetOf<Int>()
+        while(true) {
+            var nums = n.toString().toCharArray()
+            val ans = 0
+            for (x in nums) {
+                digit = x.digitToInt()
+                ans += digit * digit
+            }
+            if (ans == 1) return true
+            if (ans in seen) return false
+
+            seen.adds(ans)
+        }
+    }
+}
